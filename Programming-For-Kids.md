@@ -27,3 +27,5 @@
 * [Wikipedia](https://en.wikipedia.org/wiki/List_of_educational_programming_languages#Children) - List of educational programming languages for Children
 * [LightBot](http://lightbot.com) - A puzzle game based on coding; it secretly teaches you programming logic as you play
 * [SpriteBox](http://spritebox.com) - A full-blown adventure game that gets you coding.
+
+### Posts : [[1]](https://www.facebook.com/groups/egyptian.geeks/permalink/1375472082492496/), [[2]](https://www.facebook.com/groups/egyptian.geeks/permalink/1383946958311675/), [[3]](https://www.facebook.com/groups/egyptian.geeks/permalink/1719860841386950/), [[4]](https://www.facebook.com/groups/egyptian.geeks/permalink/1850831831623183/)
