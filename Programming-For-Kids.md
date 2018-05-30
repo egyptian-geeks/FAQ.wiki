@@ -19,11 +19,11 @@
 * [Code for Life](https://www.codeforlife.education) - Fun, free and easy
 * [Jeroo](http://jeroo.org) - Learn fundamental concepts of object-oriented programming
 * [ScriptAcademy](https://www.scriptacademy.net) - 10 steps to learn how to make games using JavaScript.
-* [nostarch](https://nostarch.com/catalog/kids) - Extensive range of books
+* [nostarch](https://nostarch.com/catalog/kids) - Extensive range of books aimed at kids.
 * [Boy's Life](https://boyslife.org/merit-badges/programming-merit-badge) - Has a bunch of online resources aimed at kids.
 * [BlueJ](https://www.bluej.org) - Visual IDE.
 * [CodeCombat](https://codecombat.com) - Platform for students to learn computer science while playing through a real game.
-* [PrediGame](http://predigame.io) - Platform for students to learn computer science while playing through a real game.
+* [PrediGame](http://predigame.io) - an instructional platform that teaches the basics of coding through the creation of arcade games.
 * [Wikipedia](https://en.wikipedia.org/wiki/List_of_educational_programming_languages#Children) - List of educational programming languages for Children
 * [LightBot](http://lightbot.com) - A puzzle game based on coding; it secretly teaches you programming logic as you play
 * [SpriteBox](http://spritebox.com) - A full-blown adventure game that gets you coding.
