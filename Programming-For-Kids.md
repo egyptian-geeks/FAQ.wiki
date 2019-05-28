@@ -28,5 +28,6 @@
 1. [Wikipedia](https://en.wikipedia.org/wiki/List_of_educational_programming_languages#Children) - List of educational programming languages for Children.
 1. [LightBot](http://lightbot.com) - A puzzle game based on coding; it secretly teaches you programming logic as you play.
 1. [SpriteBox](http://spritebox.com) - A full-blown adventure game that gets you coding.
+1. [HelloCode](https://hellocode.me) - Hello Code teaches kids the concepts of coding through a fun unique programming language developed especially for them: SmoothY!
 
-### Posts : [[1]](https://www.facebook.com/groups/egyptian.geeks/permalink/1375472082492496/), [[2]](https://www.facebook.com/groups/egyptian.geeks/permalink/1383946958311675/), [[3]](https://www.facebook.com/groups/egyptian.geeks/permalink/1719860841386950/), [[4]](https://www.facebook.com/groups/egyptian.geeks/permalink/1850831831623183/)
+### Posts : [[1]](https://www.facebook.com/groups/egyptian.geeks/permalink/1375472082492496/), [[2]](https://www.facebook.com/groups/egyptian.geeks/permalink/1383946958311675/), [[3]](https://www.facebook.com/groups/egyptian.geeks/permalink/1719860841386950/), [[4]](https://www.facebook.com/groups/egyptian.geeks/permalink/1850831831623183/), [[5]](https://www.facebook.com/groups/egyptian.geeks/permalink/2392357070803987/)
