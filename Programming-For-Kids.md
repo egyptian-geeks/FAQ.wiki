@@ -3,6 +3,7 @@
 1. [Scratch](http://scratch.mit.edu) - A visual programming language and online community.
 1. [Scratch Programming Playground](http://inventwithscratch.com/book) - Tutorial by Al Sweigart.
 1. [code.org](http://code.org) - Includes free coding lessons fro kids.
+1. [Swift Playgrounds](https://www.apple.com/swift/playgrounds/) - App for iPad that makes learning Swift interactive and fun.
 1. [KTByte](https://www.ktbyte.com/java-tutorial) - Java Tutorials.
 1. [S2JS](http://www.s2js.com) - Bridge between Scratch and JavaScript.
 1. [Pencil Code](http://pencilcode.net) - An editor that lets you work in either blocks or text.
@@ -11,7 +12,7 @@
 1. [jupyter4kids](https://github.com/mikkokotila/jupyter4kids) - A series of notebooks that help teach kids principles of programming, python and maths.
 1. [App Inventor](http://appinventor.mit.edu/explore) - Cloud-based tool, to build apps right in your web browser.
 1. [Khan Academy](https://www.khanacademy.org/computing/computer-programming) - Learn the basics, starting with Intro to programming.
-1. [Lego Mindstorms](http://www.lego.com/en-us/mindstorms) - A hardware software platform produced for the development of programmable robots.
+1. [Lego Mindstorms](http://www.lego.com/en-us/mindstorms) - A hardware-software platform produced for the development of programmable robots.
 1. [Arduino](http://store.arduino.cc) - Single-board microcontrollers for building digital devices and interactive objects.
 1. [Alice](http://www.alice.org/index.php) - An innovative block-based programming environment that makes it easy to create animations.
 1. [Codecademy](http://labs.codecademy.com) - Kids learn as they make apps and games, mod Minecraft, fly drones, learn Python, and so much more. Ages 7+.
